@@ -1,4 +1,4 @@
-# Rover
+# Rover Simulation
 
 ## Initial Requirements
 Mars Rovers
@@ -39,3 +39,15 @@ MMRMMRMRRM
 Expected Output:
 1 3 N
 5 1 E
+
+## Build & Run
+
+```bash
+dotnet run --project RoverSimulation.Console
+```
+
+## Tests
+
+```bash
+dotnet test
+```
